@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulador de Compras</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Simulador de Compras</h1>
+
+  <form id="formProducto">
+    <input type="text" id="nombre" placeholder="Producto" required>
+    <input type="number" id="precio" placeholder="Precio" required>
+    <button type="submit">Agregar</button>
+  </form>
+
+
+  <h2>Carrito</h2>
+  <ul id="listaCarrito"></ul>
+
+
+  <p id="total">Total: $0</p>
+
+
+  <button id="vaciar">Vaciar Carrito</button>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
